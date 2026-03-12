@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: analytics-service
+    stats-file-abs-path: D://stats.txt
+
+server:
+  port: 8082
+  servlet:
+    context-path: /train-ticket-analytic-service/api/v1
